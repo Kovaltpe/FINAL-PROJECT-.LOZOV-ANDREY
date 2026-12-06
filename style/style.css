@@ -1,0 +1,486 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    border-radius: 0px;
+    margin: 0;
+    padding: 0;
+}
+
+.site-header {
+    position: relative;
+    isolation: isolate;
+}
+
+.site-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.site-header::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.site-header::before {
+    z-index: -2;
+    background: url("../images/glass.jpg") center / cover no-repeat;
+}
+
+.site-header::after {
+    z-index: -1;
+    background-image: linear-gradient(
+            120deg,
+            rgba(250, 235, 215, 0.62),
+            rgba(222, 184, 135, 0.62),
+            rgba(244, 215, 181, 0.62),
+            rgba(255, 244, 230, 0.62)
+    );
+    background-size: 300% 300%;
+    background-position: 0% 50%;
+    
+    animation: header-gradient 10s ease-in-out infinite alternate;
+}
+
+@keyframes header-gradient {
+    from {
+        background-position: 0% 50%;
+    }
+    to {
+        background-position: 100% 50%;
+    }
+}
+
+@keyframes coffee-caption-gradient {
+    from {
+        background-position: 0% 50%;
+    }
+    to {
+        background-position: 100% 50%;
+    }
+}
+
+
+.navigation {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    width: 100%;
+    padding: 10px 24px;
+    background: rgba(255, 248, 238, 0.88);
+    border-bottom: 1px solid rgba(56, 41, 31, 0.12);
+    backdrop-filter: blur(12px);
+}
+
+.navigation ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    gap: clamp(12px, 3vw, 32px);
+    min-height: 40px;
+}
+
+.navigation a {
+    position: relative;
+    display: inline-block;
+    padding: 8px 2px;
+    color: #38291f;
+    font-family: "Lobster Two", cursive;
+    font-size: 19px;
+    text-decoration: none;
+    transition: color 180ms ease, transform 180ms ease;
+}
+
+.navigation a::after {
+    position: absolute;
+    right: 0;
+    bottom: 3px;
+    left: 0;
+    height: 2px;
+    background: #9a5c3d;
+    content: "";
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 180ms ease;
+}
+
+.navigation a:hover,
+.navigation a:focus-visible {
+    color: #9a5c3d;
+    transform: translateY(-2px);
+}
+
+.navigation a:hover::after,
+.navigation a:focus-visible::after {
+    transform: scaleX(1);
+}
+
+.hero {
+    padding: 48px 24px;
+    text-align: center;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    max-width: 800px;
+    margin: 10px auto;
+    padding: 32px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 16px;
+    background: rgba(255, 248, 238, 0.42);
+    animation: hero-pulse 5s ease-in-out infinite;
+    transition: box-shadow 300ms ease, background-color 300ms ease;
+}
+
+.hero-content:hover {
+    animation: hero-hover 300ms ease forwards;
+    background: rgba(255, 248, 238, 0.58);
+    box-shadow: 0 14px 36px rgba(56, 41, 31, 0.14);
+}
+
+@keyframes hero-pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.025);
+    }
+}
+
+@keyframes hero-hover {
+    to {
+        transform: scale(1.03);
+    }
+}
+
+.logo {
+    font-family: "Mogra", cursive;
+    font-size: 36px;
+    line-height: 44px;
+    color: #38291f;
+}
+
+.hero-text {
+    margin: 10px 5px;
+    color: #38291f;
+}
+
+.hero-text{
+    font-family: "Paprika", cursive;
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.hero-text {
+    font-family: "Lobster Two", cursive;
+    font-size: 24px;
+    line-height: 30px;
+}
+
+@media (max-width: 520px) {
+    .navigation {
+        padding: 8px 12px;
+    }
+
+    .navigation ul {
+        flex-wrap: wrap;
+        gap: 4px 18px;
+    }
+
+    .navigation a {
+        font-size: 17px;
+    }
+}
+
+.fashion-history {
+    padding: clamp(48px, 8vw, 96px) 24px;
+    background: #f4eee3;
+    color: #38291f;
+    scroll-margin-top: 80px;
+}
+
+.history-container {
+    width: min(100%, 1080px);
+    margin: 0 auto;
+}
+
+.history-heading {
+    margin: 0 auto 36px;
+    text-align: center;
+}
+
+.history-kicker {
+    margin-bottom: 10px;
+    color: #8a6040;
+    font-family: "Lobster Two", cursive;
+    font-size: 20px;
+    letter-spacing: 0.04em;
+}
+
+.history-heading h2 {
+    margin-bottom: 14px;
+    color: #38291f;
+    font-family: "Lobster Two", cursive;
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.history-heading > p:last-child {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #6a594b;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.intro-card{
+    margin-bottom: 28px;
+    padding: clamp(24px, 4vw, 40px);
+    border: 1px solid rgba(91, 67, 48, 0.14);
+    border-radius: 18px;
+    background: rgba(255, 252, 247, 0.82);
+    box-shadow: 0 12px 36px rgba(56, 41, 31, 0.06);
+}
+.decade-card {
+    border: 1px solid rgba(91, 67, 48, 0.14);
+    border-radius: 18px;
+    background: rgba(255, 252, 247, 0.82);
+    box-shadow: 0 12px 36px rgba(56, 41, 31, 0.06);
+}
+
+.intro-card {
+    margin-bottom: 28px;
+    padding: clamp(24px, 4vw, 40px);
+}
+
+.intro-card h3{
+    margin-bottom: 16px;
+    color: #493529;
+    font-family: "Lobster Two", cursive;
+    font-size: clamp(25px, 3.5vw, 34px);
+    font-weight: 700;
+    line-height: 1.25;
+}
+.decade-heading h3 {
+    color: #493529;
+    font-family: "Lobster Two", cursive;
+    font-size: clamp(25px, 3.5vw, 34px);
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.intro-card h3 {
+    margin-bottom: 16px;
+}
+
+.intro-card p{
+    color: #51463d;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.8;
+}
+.story-card p {
+    color: #51463d;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.intro-card p + p,
+.story-card p + p {
+    margin-top: 14px;
+}
+
+.history-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 28px 0;
+}
+
+.gallery-frame {
+    display: flex;
+    flex-direction: column;
+    height: 420px;
+    overflow: hidden;
+    box-sizing: border-box;
+    border: 1px solid rgba(91, 67, 48, 0.14);
+    border-radius: 16px;
+    background: #fffaf3;
+    box-shadow: 0 10px 28px rgba(56, 41, 31, 0.08);
+}
+
+.gallery-image {
+    display: block;
+    width: 100%;
+    min-height: 0;
+    flex: 1 1 auto;
+    box-sizing: border-box;
+    padding: 12px;
+    object-fit: contain;
+    object-position: center;
+    transition: filter 180ms ease;
+}
+
+.gallery-caption {
+    display: flex;
+    min-height: 62px;
+    flex: 0 0 62px;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    margin: 0 12px 12px;
+    padding: 10px 16px;
+    border: 1px solid rgba(105, 74, 49, 0.2);
+    border-radius: 12px;
+    background: linear-gradient(120deg, #f3e5d3, #dfc5a6, #f7ecdf, #d9b894);
+    background-size: 250% 250%;
+    box-shadow: 0 4px 12px rgba(67, 47, 31, 0.12);
+    color: #493529;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+    animation: coffee-caption-gradient 9s ease-in-out infinite alternate;
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.gallery-caption:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 16px rgba(67, 47, 31, 0.18);
+}
+
+.decade-card {
+    margin-top: 28px;
+    padding: 24px 16px 28px;
+    scroll-margin-top: 80px;
+}
+
+.decade-heading {
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(91, 67, 48, 0.16);
+}
+
+.decade-heading .history-kicker {
+    margin-bottom: 8px;
+}
+
+.story-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.story-card {
+    padding: 22px;
+    border: 1px solid rgba(91, 67, 48, 0.12);
+    border-radius: 14px;
+    background: #fffdf9;
+}
+
+.story-card h4 {
+    margin-bottom: 10px;
+    color: #815b3c;
+    font-family: "Lobster Two", cursive;
+    font-size: 23px;
+}
+
+.story-card-feature {
+    grid-column: 1 / -1;
+    background: #eee5d8;
+}
+
+.closing-note {
+    color: #493529 !important;
+    font-weight: 700;
+}
+
+.history-heading{
+    transition: transform 180ms ease;
+}
+.decade-heading {
+    transition: transform 180ms ease;
+}
+
+.intro-card{
+    transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+.decade-card{
+    transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+.story-card{
+    transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+.gallery-frame {
+    transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+
+.history-heading:hover {
+    transform: translateY(-2px);
+}
+.decade-heading:hover {
+    transform: translateY(-2px);
+}
+
+.intro-card:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px rgba(56, 41, 31, 0.12);
+}
+.decade-card:hover{ 
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px rgba(56, 41, 31, 0.12);
+}
+.story-card:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px rgba(56, 41, 31, 0.12);
+}
+.gallery-frame:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px rgba(56, 41, 31, 0.12);
+}
+
+.intro-card:hover{
+    background-color: #fffaf2;
+}
+.story-card:hover {
+    background-color: #fffaf2;
+}
+
+.gallery-frame:hover .gallery-image {
+    filter: brightness(1.025);
+}
+
+@media (max-width: 700px) {
+    .fashion-history {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .story-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .story-card-feature {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 520px) {
+    .history-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+
