@@ -483,4 +483,269 @@
     }
 }
 
+.modern-century {
+    padding: clamp(52px, 8vw, 96px) 24px;
+    background: #ded5c8;
+    color: #292421;
+    scroll-margin-top: 80px;
+}
+
+.modern-container {
+    width: min(100%, 1080px);
+    margin: 0 auto;
+}
+
+.modern-heading {
+    margin: 0 auto 36px;
+    text-align: center;
+}
+
+.modern-kicker {
+    margin-bottom: 10px;
+    color: #5d4a3d;
+    font-family: "Lobster Two", cursive;
+    font-size: 20px;
+    letter-spacing: 0.04em;
+}
+
+.modern-title {
+    margin-bottom: 14px;
+    color: #25211f;
+    font-family: "Lobster Two", cursive;
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.modern-subtitle {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #62584f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.modern-intro {
+    margin-bottom: 28px;
+    padding: clamp(24px, 4vw, 40px);
+    border: 1px solid rgba(52, 45, 40, 0.18);
+    border-radius: 18px;
+    background: rgba(238, 232, 222, 0.88);
+    box-shadow: 0 12px 36px rgba(38, 33, 29, 0.09);
+    transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+
+.modern-intro:hover {
+    transform: translateY(-2px);
+    background: #eee8dc;
+    box-shadow: 0 14px 32px rgba(38, 33, 29, 0.14);
+}
+
+.modern-intro-title {
+    margin-bottom: 16px;
+    color: #332d29;
+    font-family: "Lobster Two", cursive;
+    font-size: clamp(25px, 3.5vw, 34px);
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.modern-paragraph {
+    color: #49413b;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.modern-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin: 28px 0;
+}
+
+.modern-photo-frame {
+    height: 300px;
+    overflow: hidden;
+    border: 1px solid rgba(52, 45, 40, 0.16);
+    border-radius: 16px;
+    background: #cfc5b6;
+    box-shadow: 0 10px 28px rgba(38, 33, 29, 0.1);
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.modern-photo-frame:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px rgba(38, 33, 29, 0.16);
+}
+
+.modern-photo-placeholder {
+    display: flex;
+    height: 238px;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid rgba(52, 45, 40, 0.12);
+    background: linear-gradient(135deg, #b7ac9d, #d9d1c4);
+    color: #665b51;
+    font-family: "Lobster Two", cursive;
+    font-size: 22px;
+}
+
+.modern-photo-caption {
+    display: flex;
+    height: 62px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 10px;
+    color: #3f3833;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.modern-period-gallery {
+    margin: 28px 0;
+    padding: 18px;
+    border: 1px solid rgba(52, 45, 40, 0.14);
+    border-radius: 18px;
+    background: rgba(207, 197, 182, 0.5);
+}
+
+.modern-period-kicker {
+    margin-bottom: 14px;
+    color: #4f443a;
+    font-family: "Lobster Two", cursive;
+    font-size: 18px;
+    text-align: center;
+}
+
+.modern-era-card {
+    margin-top: 28px;
+    padding: 24px 16px 28px;
+    border: 1px solid rgba(52, 45, 40, 0.18);
+    border-radius: 18px;
+    background: rgba(238, 232, 222, 0.88);
+    box-shadow: 0 12px 36px rgba(38, 33, 29, 0.09);
+    scroll-margin-top: 80px;
+    transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+
+.modern-era-card:hover {
+    transform: translateY(-2px);
+    background: #eee8dc;
+    box-shadow: 0 14px 32px rgba(38, 33, 29, 0.14);
+}
+
+.modern-era-heading {
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(52, 45, 40, 0.18);
+}
+
+.modern-era-kicker {
+    margin-bottom: 8px;
+    color: #66584c;
+    font-family: "Lobster Two", cursive;
+    font-size: 18px;
+}
+
+.modern-era-title {
+    color: #332d29;
+    font-family: "Lobster Two", cursive;
+    font-size: clamp(25px, 3.5vw, 34px);
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.modern-story-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.modern-story-card {
+    padding: 22px;
+    border: 1px solid rgba(52, 45, 40, 0.16);
+    border-radius: 14px;
+    background: #f3eee4;
+    transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+
+.modern-story-card:hover {
+    transform: translateY(-2px);
+    background: #f6f1e7;
+    box-shadow: 0 14px 32px rgba(38, 33, 29, 0.12);
+}
+
+.modern-story-title {
+    margin-bottom: 10px;
+    color: #51443a;
+    font-family: "Lobster Two", cursive;
+    font-size: 23px;
+}
+
+.modern-story-paragraph {
+    color: #49413b;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.modern-story-paragraph + .modern-story-paragraph {
+    margin-top: 14px;
+}
+
+.modern-aesthetic {
+    margin-top: 14px;
+    color: #332d29;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.modern-era-final {
+    margin-bottom: 28px;
+}
+
+.modern-summary {
+    padding: clamp(24px, 4vw, 40px);
+    border: 1px solid rgba(52, 45, 40, 0.18);
+    border-radius: 18px;
+    background: #b9ae9e;
+    box-shadow: 0 12px 36px rgba(38, 33, 29, 0.09);
+}
+
+.modern-summary-title {
+    margin-bottom: 14px;
+    color: #2d2926;
+    font-family: "Lobster Two", cursive;
+    font-size: 30px;
+}
+
+.modern-summary-paragraph {
+    color: #3f3934;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+    .modern-century {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .modern-story-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modern-photo-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 
